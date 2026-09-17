@@ -1,0 +1,192 @@
+\documentclass[11pt, letterpaper]{article}
+
+\usepackage[letterpaper,margin=0.45in]{geometry}
+\usepackage{mathptmx}          % Times-like font
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{hyperref}
+\usepackage{fontawesome}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\newcommand{\resumesection}[1]{%
+    \vspace{7pt}%
+    {\bfseries\large #1}%
+    \par
+    \vspace{2pt}%
+    \noindent
+    \hrule
+    \vspace{3pt}%
+}
+
+\newcommand{\entry}[4]{%
+    
+    % removes extra whitespaces on edges/margins
+    
+    \begin{tabularx}{\textwidth}{@{}X r@{}}
+        \textbf{#1} & #2 \\ % Place(1)  City, State(2)
+        \textit{#3} & #4    % Role (3)  [Mo Yr](4)
+    \end{tabularx}
+}
+
+\newenvironment{resumebullets}
+  {\begin{itemize}[
+      leftmargin=30pt,
+      label=\textbullet,
+      itemsep=-1.5pt,
+      topsep=0pt,
+      parsep=1pt,
+      partopsep=0pt
+  ]}
+  {\end{itemize}}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+}
+
+\begin{document}
+
+\begin{center}
+    {\fontsize{25}{29}\selectfont\bfseries NAME}
+
+    \vspace{2pt}
+
+    \rule{\textwidth}{0.4pt}
+
+    \vspace{4pt}
+
+    City, State Zip
+    \textbullet\ 
+    (\#\#\#) \#\#\#-\#\#\#\# % phone number
+    \textbullet\ 
+    name@email.com
+    \textbullet\ 
+    www.linkedin.com/in/name
+    \textbullet\
+    www.github.com/
+
+    \vspace{0pt}
+
+    \rule{\textwidth}{0.4pt}
+\end{center}
+
+% EDUCATION
+
+\resumesection{EDUCATION}
+
+% removes extra whitespaces on edges/margins
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{The University of Tennessee, Knoxville,} [College]
+    & Knoxville, Tennessee \\
+
+    \textit{Bachelor of [topic]}
+    & Graduation: Month Year
+\end{tabularx}
+
+\vspace{1pt}
+
+Major: Insert here
+\hspace{12pt}
+Concentration or Collateral (if appropriate): \textit{Insert here}
+
+\vspace{1pt}
+
+Cumulative GPA: \#.\#\#/4.00 (optional)
+\hspace{18pt}
+Major GPA: \#.\#\#/4.00 (optional)
+
+\vspace{1pt}
+
+Dean's List, \# semesters (optional)
+
+% SKILLS
+
+\resumesection{SKILLS}
+
+Computer: Include proficiency level
+
+\vspace{1pt}
+
+Language: Include proficiency level
+
+% PROFESSIONAL EXP
+
+\resumesection{PROFESSIONAL EXPERIENCE}
+
+\entry
+    {Organization Name}
+    {City, State}
+    {Position Title}
+    {Month Year -- Present}
+
+\begin{resumebullets}
+    \item Start bullets with strong action verbs and avoid using responsible for, helped, or assisted
+    \item Focus on information relevant to the reader
+    \item Write bullets that showcase relevant skills, experiences and results using the STAR method
+          (Situation/Task, Action/Skills, and Results/Purpose)
+    \item Use numbers to quantify experiences when able
+\end{resumebullets}
+
+\vspace{7pt}
+
+\entry
+    {Organization Name}
+    {City, State}
+    {Position Title}
+    {Month Year -- Month Year}
+
+\begin{resumebullets}
+    \item It is okay to have a different number of bullets per experience
+    \item Vary your language and do not reuse the same action verb in an experience
+    \item Do not re-use the same wording in a bullet even if doing similar work
+\end{resumebullets}
+
+\resumesection{LEADERSHIP EXPERIENCE}
+
+\entry
+    {Organization Name}
+    {City, State}
+    {Position Title}
+    {Month Year -- Month Year}
+
+\begin{resumebullets}
+    \item Use the same bullet format throughout the entire resume
+    \item A bullet can go onto a second line as long as information adds value to the reader but avoid bullets that are only 1--2 words onto the second line
+\end{resumebullets}
+
+\resumesection{INTERNATIONAL EXPERIENCE}
+
+\entry
+    {Institution Name}
+    {City, Country}
+    {Program Title}
+    {Month Year -- Month Year}
+
+\begin{resumebullets}
+    \item Highlight relevant courses, skills, language immersion or other experience to showcase your learning
+    \item Consistency in formatting is important
+\end{resumebullets}
+
+\resumesection{ACADEMIC PROJECT EXPERIENCE}
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{Course Name,} Institution Name
+    & City, State \\
+
+    \textit{Title}
+    & Month Year -- Month Year
+\end{tabularx}
+
+\begin{resumebullets}
+    \item Showcase relevant skills, experiences and results of the project
+    \item Projects should be relevant to the reader whether based on subject matter, skills gained or results
+\end{resumebullets}
+
+\end{document}
